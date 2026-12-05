@@ -12,6 +12,13 @@ Count Four does not send email, take a card, accept an upload, or call a model. 
 
 Website: https://imrandev.bd
 
+## Features
+
+- **Save the pair.** Name the pair and choose inhale and exhale. Both must be whole numbers from 2 to 8. The server rejects anything else.
+- **Watch the second.** The large numeral counts the inhale, then the exhale. Pause if you want the numeral to stay put. There is no hold step.
+- **Mark the round.** A round is one inhale plus one exhale. Press Mark round done when you have finished both counts. The mark is yours to add or remove.
+- **File the day.** ROUND_DONE writes the number of rounds marked done that day. If roundEnabled is off, the filed count stays as it was.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma, SQLite (`prisma/dev.db`), bcryptjs, and jose (HS256 httpOnly JWT). Roles are ADMIN, STAFF, and USER. Middleware guards the desk, admin, and CSV route.
