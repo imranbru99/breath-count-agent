@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="White rings around the numeral 4">
+  <rect width="200" height="200" rx="28" fill="#2f6f97"/>
+  <circle cx="100" cy="100" r="86" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.5"/>
+  <circle cx="100" cy="100" r="70" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.8"/>
+  <circle cx="100" cy="100" r="54" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <text x="100" y="118" text-anchor="middle" font-size="72" font-family="Arial Narrow, sans-serif" fill="#ffffff">4</text>
+</svg>
