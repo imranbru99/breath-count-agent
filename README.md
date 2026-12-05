@@ -10,6 +10,8 @@ The only care line in the product is: This is a count you set. If you feel unsaf
 
 Count Four does not send email, take a card, accept an upload, or call a model. There is no Redis.
 
+Website: https://imrandev.bd
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind CSS, ESLint, Prisma, SQLite (`prisma/dev.db`), bcryptjs, and jose (HS256 httpOnly JWT). Roles are ADMIN, STAFF, and USER. Middleware guards the desk, admin, and CSV route.
